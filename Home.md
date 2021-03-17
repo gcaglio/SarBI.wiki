@@ -1,0 +1,5 @@
+This open source project wants to bring a business intelligence support to elaborate system metrics and statistics collected by the sar command and format them in an ready-to-use way to be imported by BI tools like QlikView or PowerBI.
+
+Actually I focused my attention to PowerBI business intelligence platform (the desktop app is actually freely downloadable), which allow me to define one per-analysis document and simply refresh it with the new data, letting me (or direclty the customers) drill down on the system usage metrics and evaluate different scenarios interactively during a meeting, with only few clicks.
+
+If you (can imagine to) administer a large IT infrastructure you know what really means to have the ability to compare and drilldown on various system metrics in realtime, applying filtering and selections without having to open a lot of PDFs or document one for each system, one with a "view" of the infrastructure. 
