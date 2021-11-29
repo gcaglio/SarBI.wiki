@@ -18,6 +18,9 @@ _sadf_metric_parameter (optional) is the sadf parameter of the metric you want t
 These commands will output the usage
 
 `./sadfbi_v10.sh`
+
 `./sadfbi_v10.sh -h`
+
 `./sadfbi_v10.sh --help`
+
 `./sadfbi_v10.sh -?`
