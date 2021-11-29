@@ -4,7 +4,9 @@
 4) click the modify query button in the ribbon, it will open a new window with the "query editor" view
 5) click in the advanced editing button in the ribbon i the "query editor" window
 6) you will see something like this :
-Origine = Csv.Document(File.Contents("C:\utility\sarbi\data\........csv"),[Delimiter=";", Encoding=1252]),
+
+`Origine = Csv.Document(File.Contents("C:\utility\sarbi\data\........csv"),[Delimiter=";", Encoding=1252]),`
+
 the only thing you have to change is the path to your csv file
 7) confirm the editing in the advanced editing window
 8) click on the close and apply button to apply modification and engage the data reload
